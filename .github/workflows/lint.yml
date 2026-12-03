@@ -1,0 +1,24 @@
+name: lint
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: markdownlint
+        run: npx --yes markdownlint-cli2 "**/*.md" "#node_modules"
+      - name: python syntax
+        run: |
+          python -m py_compile scripts/readonly-diff.py
+      - name: no real hostnames
+        run: |
+          if grep -rInE "(https?://)?[a-z0-9.-]+\.(edu\.cn|com\.cn)" --include="*.md" . ; then
+            echo "发现疑似真实域名，请脱敏"; exit 1
+          fi
