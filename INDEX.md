@@ -38,7 +38,7 @@
 
 ## 文件清单
 
-```
+```text
 SKILL.md                    主模型（读完这一份即可开工）
 INDEX.md                    本文件
 README.md / README.en.md    项目说明

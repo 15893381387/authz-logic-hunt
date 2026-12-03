@@ -18,7 +18,7 @@
 
 ## 里面有什么
 
-```
+```text
 authz-logic-hunt/
 ├─ SKILL.md                 推理模型主文件（判层 → 对象图 → 缺维 → 验伪 → 升链）
 ├─ INDEX.md                 按「你现在卡在哪」查表

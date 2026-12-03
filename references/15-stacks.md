@@ -49,7 +49,7 @@
 
 ## 4. yudao（芋道 ruoyi-vue-pro）
 
-- **鉴权落点**：/admin-api/** 需要 token，/app-api/** 需要会员 token；SecurityConfiguration 的 permitAll 列表。
+- **鉴权落点**：`/admin-api/**` 需要 token，`/app-api/**` 需要会员 token；SecurityConfiguration 的 permitAll 列表。
 - **高频缺口**：admin-api 里混入了给 C 端用的接口（未加 @PreAuthenticated）；tenant-id 头只是上下文，不校验用户属于该租户（A5 跨租户）；字典/地区/租户 simple-list 常白名单。
 - **探测**：POST /admin-api/system/captcha/get 确认白名单；/system/tenant/simple-list、/system/dict-data/type/sex；注册接口是否存在（register 开着就能自建号）。
 - **陷阱**：aj-captcha 的 token 一次性，check 与业务提交必须同一次 get；captchaVerification 是 AES(token + 三段横线 + 明文 pointJson)，传密文版必失败。

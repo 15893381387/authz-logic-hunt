@@ -18,7 +18,7 @@ This repo is built on three judgments:
 
 ## Layout
 
-```
+```text
 SKILL.md              the model: layer check → object graph → missing dimension → falsification → escalation
 references/00-model.md        the four-tuple, A1–A7 binding points, annotation protocol
 references/05-principles.md   eight root causes: mechanism, code shape, why developers write it

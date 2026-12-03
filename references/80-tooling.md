@@ -52,7 +52,7 @@ curl -i -sS 'https://target.example/api/detail?id=1002' \
 
 ## 6. 证据落盘
 
-```
+```text
 _raw/
   01_baseline.req 01_baseline.resp
   02_id-victim.req 02_id-victim.resp
